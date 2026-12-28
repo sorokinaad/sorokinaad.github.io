@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Отдел веб-технологий: команда</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Отдел веб-технологий: команда</h1>
+  <p>Кликни на персонажа у его стола, чтобы познакомиться!</p>
+</header>
+
+<div class="office-wrap">
+  <div class="office" id="office">
+    <div class="door">🚪 ВХОД</div>
+
+    <!-- стены (позиции по плану кабинета, толщина одинаковая — 10px) -->
+    <div class="wall" style="left:12.5%; top:45%; width:12px;  height:53%;"></div>
+    <div class="wall" style="left:.5%;   top:45%; width:9%;    height:12px;"></div>
+    <div class="wall" style="left:60.5%; top:27%; width:12px;  height:53%;"></div>
+    <!-- единая стена над Соней, Аней Ю., Даней, Дашей П., Машей и Артемом -->
+    <div class="wall" style="top:27%;    left:23%; width:77%;   height:12px;"></div>
+    <!-- загиб стены: за спинами Тимура и Глеба (единая линия, сегменты перекрываются на 12px) -->
+    <div class="wall" style="left:12%;   top:2%;  width:calc(11% + 12px); height:12px;"></div>
+    <div class="wall" style="left:23%;   top:2%;  width:12px;  height:calc(25% + 12px);"></div>
+
+    <!-- растения -->
+    <div class="plant" style="left:2%;  bottom:2%;">🪴</div>
+    <div class="plant" style="right:2%; top:2%;">🌿</div>
+    <div class="plant" style="right:45%; bottom:1%;">🌵</div>
+
+    <!-- пустой стол -->
+    <div class="desk-free" style="left:45%; top:64%;">💻 рабочий комп<br>никто не сидит</div>
+  </div>
+</div>
+
+<!-- Панель диалога: всегда на месте, карта не двигается -->
+<div class="dock">
+  <div class="dialog" id="dialog" role="dialog" aria-live="polite">
+    <div class="avatar-box">
+      <div class="char-big" id="dAvatar">👋</div>
+      <div class="who" id="dName">Давай познакомимся!</div>
+      <div class="role" id="dRole">выбери сотрудника на карте</div>
+    </div>
+    <div class="text-area">
+      <div class="speech" id="dSpeech">👆 Кликни на любого персонажа у его стола — он представится и расскажет о себе пару фактов.</div>
+      <div class="buttons" id="dButtons"></div>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
